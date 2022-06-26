@@ -1,0 +1,23 @@
+# Documentation - The art of breaking down the software to its core functions and features 
+
+The software speaks through its documentation so it depends a lot on documenting software in a well-organized manner for it to express itself clearly and precisely to the user. The software letting the user understand its features and functions well means it packs the documentation that is easy for the user's senses. 
+
+## Functional or task-oriented - Determine the need and deliver the purpose-based documentation
+
+Differentiate between function-oriented or aim-based documentation to align it well to the users' goals and help them achieve those. Ultimately, your documentation plays a key part in enabling users to meet their expectations. 
+
+### Profiling and versioning - Delivering documentation on diverse users' varying purposes and needs
+
+Your single documentation must hold the potential to be profiled and versioned as per the diverse users' goals and needs with the software. As the user may vary from beginner to experienced, your documentation must enable them to perform at their best using the software.          
+
+### Updation and maintenance - Both keep your documentation relevant to the user's goal
+
+Reflecting updates in the software, your documentation must sound them and aware users of the advantages they could gain by leveraging the improved functions and features of the software. Keep updating your documentation with the arriving new improvements to the software and maintain its relevance to the users' goals.          
+
+
+
+       
+
+
+
+        
