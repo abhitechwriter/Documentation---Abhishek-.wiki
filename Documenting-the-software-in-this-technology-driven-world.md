@@ -25,7 +25,8 @@ Reflecting updates in the software, your documentation must sound them and aware
 
 ![This is an image with a quote](https://github.com/abhitechwriter/Documentation---Abhishek-/blob/main/Screenshot%202022-06-24%20175230.png)
 
-Lets further discuss: [abhishek.iimt09@gmail.com](mailto: abhishek.iimt09@gmail.com )     
+Lets further discuss: 
+[abhishek.iimt09@gmail.com](mailto:abhishek.iimt09@gmail.com )     
 
        
 
