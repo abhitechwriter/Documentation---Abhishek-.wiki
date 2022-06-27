@@ -3,8 +3,6 @@
 2. [Functional or task-oriented - Determine the need and deliver the purpose-based documentation](Functional-or-task-oriented-Determine-the-need-and-deliver-the-purpose-based-documentation)
 3. [Profiling and versioning - Deliver documentation based on users' varying purposes and needs](Profiling-and-versioning-Deliver-documentation-based-on-users'-varying-purposes-and-needs )
 4. [Update and maintenance - Both keep your documentation relevant to the user's goal](Update-and-maintenance-Both-keep-your-documentation-relevant-to-the-user's-goal)
-5. [Reference Table](Reference-Table)
-
 
 # Documentation - The art of breaking down the software to its core functions and features 
 
