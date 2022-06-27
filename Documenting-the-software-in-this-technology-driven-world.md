@@ -16,6 +16,13 @@ Reflecting updates in the software, your documentation must sound them and aware
 
 
 
+
+| Documentation | About |
+--- |---
+| Functional | Function-based documentation helps users learn and perform core functions of the software. |
+| Task-Oriented | Task-based documentation aligns with specific user needs of the documentation and helps them perform those using the software. | 
+  
+
        
 
 
