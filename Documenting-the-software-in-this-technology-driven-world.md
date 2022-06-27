@@ -21,7 +21,7 @@ Reflecting updates in the software, your documentation must sound them and aware
 --- |---
 | Functional | Function-based documentation helps users learn and perform core functions of the software. |
 | Task-Oriented | Task-based documentation aligns with specific user needs of the documentation and helps them perform those using the software. | 
-  
+| Reference Type | Reference-type documentation refers to users through tables or links about specific software functions they need to know. |     
 
        
 
