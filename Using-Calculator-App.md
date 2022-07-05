@@ -3,7 +3,7 @@
 2. [How to locate the app on your phone?](How-to-locate-the-app-on-your-phone?)
 3. [How to run the app?](How-to-run-the-app?)
 4. [Example](Example)
-5. [Steps](Steps)
+
 
 
 # What is a calculator app?
