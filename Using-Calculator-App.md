@@ -1,3 +1,11 @@
+### Table of Content
+1. [What is a calculator app?](What-is-a-calculator-app?)
+2. [How to locate the app on your phone?](How-to-locate-the-app-on-your-phone?)
+3. [How to run the app?](How-to-run-the-app?)
+4. [Example](Example)
+5. [Steps](Steps)
+
+
 # What is a calculator app?
 
 The app fast calculates mathematical operations - including addition, subtraction, multiplication, & division.
@@ -8,7 +16,7 @@ Look for the calculator icon: (for Android phones)  ![Calculator app icon Androi
 
 Or, type "Calculator App" in the search box.
 
-### How to run the app
+### How to run the app?
 
 1. Tap on the icon to open the app 
 2. Tap on the keypad ![Calculator app keypad](https://user-images.githubusercontent.com/108229525/177384675-56ed21db-07dc-479c-b90c-3a21b3e924f9.png) to perform the desired operation
